@@ -14,7 +14,7 @@
 
 ### 👨‍💻 Sobre mim
 
-- ⚡ Estudante de **Engenharia Elétrica** apaixonado por tecnologia e resolução de problemas
+- ⚡ Estudante de **Engenharia Elétrica** e concluinte do curso **Técnico em Eletrotécnica pelo IFMA**
 - 💻 Estudando programação com foco em **Python** e desenvolvimento de projetos práticos
 - 🛠️ Gosto de transformar ideias do dia a dia em **aplicativos úteis e funcionais**
 - 💡 Explorando desenvolvimento web, banco de dados e automações
