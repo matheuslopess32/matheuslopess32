@@ -56,6 +56,9 @@
   <a href="mailto:matheuslopessilva19@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
   </a>
+  <a href="https://linktr.ee/M.lopes025" target="_blank">
+    <img src="https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=black" alt="Linktree" />
+  </a>
   <a href="https://github.com/matheuslopess32" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
