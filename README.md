@@ -36,11 +36,13 @@
 
 ---
 
-### 🚀 Projeto em Destaque
+### 🚀 Projetos em Destaque
 
 | Projeto | Descrição | Acesso |
 | :--- | :--- | :---: |
 | **💰 Planejamento Financeiro (PWA)** | App instalável no celular (Android e iOS) para controle de renda, contas parceladas, múltiplos perfis, gráficos de previsão e temas mensais automáticos. | [Abrir App](https://matheuslopess32.github.io/contas-de-matheus/) · [Código](https://github.com/matheuslopess32/contas-de-matheus) |
+| **🏋️ Meu Treino e Evolução** | Aplicação web para acompanhar treinos da academia e registrar evolução. | [Abrir App](https://matheuslopess32.github.io/treinos-da-academia-html/) · [Código](https://github.com/matheuslopess32/treinos-da-academia-html) |
+| **🧘 Treino Escoliose** | Guia interativo de treinos e exercícios voltados para cuidado postural e coluna. | [Abrir App](https://matheuslopess32.github.io/Treino/) · [Código](https://github.com/matheuslopess32/Treino) |
 
 ---
 
