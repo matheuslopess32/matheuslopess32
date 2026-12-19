@@ -1,10 +1,12 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:10b981&height=190&section=header&text=Ol%C3%A1,%20eu%20sou%20o%20Matheus!&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Estudante%20de%20Programa%C3%A7%C3%A3o%20%E2%80%A2%20Python%20%26%20Projetos%20Pr%C3%B3prios&descAlignY=62&descSize=17" width="100%" alt="Banner Matheus" />
+  <img src="./banner.svg" width="100%" alt="Banner Matheus Lopes" />
 </div>
+
+<br/>
 
 <div align="center">
   <a href="https://github.com/matheuslopess32">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Aprendendo+programa%C3%A7%C3%A3o+na+pr%C3%A1tica+%F0%9F%9A%80;Estudando+Python+e+automa%C3%A7%C3%B5es+%F0%9F%90%8D;Criando+aplicativos+e+projetos+reais+%F0%9F%92%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=540&lines=Estudante+de+Engenharia+El%C3%A9trica+%E2%9A%A1;Aprendendo+Python+e+automa%C3%A7%C3%B5es+%F0%9F%90%8D;Criando+aplicativos+e+projetos+pr%C3%B3prios+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </div>
 
@@ -12,7 +14,8 @@
 
 ### 👨‍💻 Sobre mim
 
-- 🌱 Atualmente estudando programação com foco em **Python** e desenvolvimento de projetos práticos
+- ⚡ Estudante de **Engenharia Elétrica** apaixonado por tecnologia e resolução de problemas
+- 🐍 Estudando programação com foco em **Python** e desenvolvimento de projetos práticos
 - 🛠️ Gosto de transformar ideias do dia a dia em **aplicativos úteis e funcionais**
 - 💡 Explorando desenvolvimento web, banco de dados e automações
 - 🚀 Sempre em busca de aprender novas tecnologias e evoluir a cada projeto
@@ -44,16 +47,10 @@
 ### 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=matheuslopess32&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&locale=pt-br" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheuslopess32&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&locale=pt-br" alt="Top Languages" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=matheuslopess32&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&locale=pt-br" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheuslopess32&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&locale=pt-br" alt="Top Languages" />
 </div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=matheuslopess32&theme=tokyonight&hide_border=true&locale=pt_BR" alt="GitHub Streak" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:10b981&height=95&section=footer" width="100%" alt="Footer" />
 </div>
