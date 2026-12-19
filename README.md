@@ -6,7 +6,7 @@
 
 <div align="center">
   <a href="https://github.com/matheuslopess32">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=540&lines=Estudante+de+Engenharia+El%C3%A9trica+%E2%9A%A1;Aprendendo+Python+e+automa%C3%A7%C3%B5es+%F0%9F%90%8D;Criando+aplicativos+e+projetos+pr%C3%B3prios+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=540&lines=Estudante+de+Engenharia+El%C3%A9trica+%E2%9A%A1;Aprendendo+Python+e+automa%C3%A7%C3%B5es+%F0%9F%92%BB;Criando+aplicativos+e+projetos+pr%C3%B3prios+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </div>
 
@@ -15,7 +15,7 @@
 ### 👨‍💻 Sobre mim
 
 - ⚡ Estudante de **Engenharia Elétrica** apaixonado por tecnologia e resolução de problemas
-- 🐍 Estudando programação com foco em **Python** e desenvolvimento de projetos práticos
+- 💻 Estudando programação com foco em **Python** e desenvolvimento de projetos práticos
 - 🛠️ Gosto de transformar ideias do dia a dia em **aplicativos úteis e funcionais**
 - 💡 Explorando desenvolvimento web, banco de dados e automações
 - 🚀 Sempre em busca de aprender novas tecnologias e evoluir a cada projeto
