@@ -6,7 +6,7 @@
 
 <div align="center">
   <a href="https://github.com/matheuslopess32">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=540&lines=Acad%C3%AAmico+de+Engenharia+El%C3%A9trica+%E2%9A%A1;Aprendendo+Python+e+automa%C3%A7%C3%B5es+%F0%9F%92%BB;Criando+aplicativos+e+projetos+pr%C3%B3prios+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=580&lines=Acad%C3%AAmico+de+Engenharia+El%C3%A9trica+%E2%9A%A1;Aspire+Leaders+Program+Alumni+(Harvard)+%F0%9F%8E%93;Coordenador+Geral+Adjunto+no+CREA-JR+MA+%F0%9F%8F%9B%EF%B8%8F;Aprendendo+Python+e+criando+projetos+reais+%F0%9F%92%BB" alt="Typing SVG" />
   </a>
 </div>
 
@@ -15,10 +15,22 @@
 ### 👨‍💻 Sobre mim
 
 - ⚡ Acadêmico de **Engenharia Elétrica** e concluinte do curso **Técnico em Eletrotécnica pelo IFMA**
+- 🎓 Finalista e concluinte do **Aspire Leaders Program 2026** (*Aspire Institute*, concebido por professores da **Harvard Business School**)
+- 🏛️ **Coordenador Geral Adjunto** no **CREA-JR MA** (Imperatriz – MA)
 - 💻 Estudando programação com foco em **Python** e desenvolvimento de projetos práticos
-- 🛠️ Gosto de transformar ideias do dia a dia em **aplicativos úteis e funcionais**
-- 💡 Explorando desenvolvimento web, banco de dados e automações
-- 🚀 Sempre em busca de aprender novas tecnologias e evoluir a cada projeto
+- 🛠️ Transformo ideias do dia a dia em **aplicativos úteis e funcionais**
+
+---
+
+### 🏆 Liderança & Formação
+
+- **🎓 Aspire Leaders Program (Cohort 3, 2026) — Aspire Institute**
+  - Programa global intensivo de liderança concebido por professores da **Harvard Business School**, selecionado entre os finalistas de mais de **44 mil candidatos** ao redor do mundo.
+- **🏛️ CREA-JR MA — Imperatriz, Maranhão** *(2 anos e 10 meses)*
+  - **Coordenador Geral Adjunto** *(dez. 2025 – atual)*
+  - **Coordenador de Gestão de Pessoas** *(mar. 2024 – dez. 2025)*
+- **⚡ IFMA — Instituto Federal do Maranhão**
+  - Concluinte do curso **Técnico em Eletrotécnica**
 
 ---
 
