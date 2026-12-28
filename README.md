@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Banner Matheus Lopes" />
+  <img src="https://raw.githubusercontent.com/matheuslopess32/matheuslopess32/main/banner.png" width="100%" alt="Banner Matheus Lopes" />
 </div>
 
 <br/>
